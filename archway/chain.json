@@ -1,7 +1,7 @@
 {
   "$schema": "../chain.schema.json",
   "chain_name": "archway",
-  "status": "live",
+  "status": "killed",
   "network_type": "mainnet",
   "website": "https://archway.io/",
   "pretty_name": "Archway",
